@@ -1,5 +1,11 @@
-# VerdictAI - Internship Assignment Submission
-### Adversarial Multi-Agent Investment Intelligence Platform
+# VERDICT.AI — Adversarial Multi-Agent Investment Intelligence Platform
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-verdict--ai--kappa--one.vercel.app-black.svg?logo=vercel)](https://verdict-ai-kappa-one.vercel.app)
+[![Next.js](https://img.shields.io/badge/Next.js-App%20Router-black.svg?logo=next.js)](https://nextjs.org/)
+[![LangGraph.js](https://img.shields.io/badge/LangGraph.js-Multi--Agent-10b981.svg)](https://langchain-ai.github.io/langgraphjs/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+> **Author:** Parvinder Kaur (`Parvinder10`) · **Live App:** [verdict-ai-kappa-one.vercel.app](https://verdict-ai-kappa-one.vercel.app)
 
 ---
 
@@ -109,7 +115,7 @@ graph TD
 * **Verdict**: **INVEST** (Confidence: **78%**)
 * **Risk Exposure Rate**: **76%**
 * **Trigger Metric**: `Capital expenditures coverage > 3.0x`
-* **Judge Executive Summary**:
+* **Judge Executive Summary**: 
   * "We render an INVEST verdict on NVIDIA with a 78% confidence score. Supported by a dominant market position in AI accelerators, robust operating cash flow, and healthy net cash margins, the company represents a highly resilient growth vehicle that justifies a long-term position."
 * **Top Opportunities**:
   * Extreme dominance in data-center hardware with a 92% market share.
@@ -122,4 +128,3 @@ graph TD
 1. **RAG 10-K Ingestion**: Implement vector database (Pinecone/Chroma) integrations to let the Evidence Validator read full 200+ page SEC 10-K PDFs and match claims with absolute precision.
 2. **Interactive Node Override**: Let users click on the Router Node to edit the expert list, or intercept the Auditor's questions to manually enter missing details.
 3. **Multi-Ticker Comparative Judge**: Allow comparative analysis on two peer companies side-by-side (e.g., Apple vs Samsung) to let a Judge agent recommend portfolio allocations.
-
